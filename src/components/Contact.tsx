@@ -40,7 +40,7 @@ export default function Contact() {
         <section id="contact" className="py-20 md:py-32 bg-zinc-950 relative overflow-hidden border-t border-white/5">
             {/* Background Elements */}
             <div className="absolute inset-0 bg-gradient-to-b from-black via-zinc-950 to-black" />
-            <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[500px] h-[500px] bg-cyan-500/10 blur-[100px] rounded-full pointer-events-none" />
+            <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[500px] h-[500px] bg-cyan-500/10 blur-[100px] rounded-full pointer-events-none" />
 
             <div className="max-w-7xl mx-auto px-6 relative z-10">
                 <motion.div

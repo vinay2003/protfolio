@@ -81,7 +81,7 @@ export default function About() {
     ];
 
     return (
-        <section id="about" className="py-24 bg-black relative">
+        <section id="about" className="py-24 bg-black relative overflow-hidden">
             <div className="max-w-7xl mx-auto px-6">
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
