@@ -49,23 +49,24 @@ export default function Hero() {
                         </div>
                     </div>
 
-                    <div className="w-full">
-                        <TextGenerateEffect words="Vinay Sharma" className="text-center text-[40px] md:text-7xl font-bold dark:text-white text-white" />
+                    <div className="w-full px-4">
+                        <TextGenerateEffect words="Vinay Sharma" className="text-center text-4xl sm:text-5xl md:text-7xl font-bold dark:text-white text-white" />
                     </div>
 
-                    <div className="py-4 max-w-2xl text-center">
+                    <div className="py-4 max-w-2xl text-center px-4">
                         <TypewriterEffect
-                            className="font-extralight text-base md:text-2xl text-zinc-300"
+                            className="font-extralight text-sm sm:text-base md:text-2xl text-zinc-300"
                             cursorClassName="bg-cyan-500"
                             words={[
                                 { text: "Software", className: "text-white font-semibold" },
                                 { text: "Engineer", className: "text-white font-semibold" },
-                                { text: "building" },
-                                { text: "scalable" },
-                                { text: "web" },
-                                { text: "applications." },
+                                { text: "building", className: "hidden sm:inline-block" },
+                                { text: "scalable", className: "hidden sm:inline-block" },
+                                { text: "web", className: "hidden sm:inline-block" },
+                                { text: "applications.", className: "hidden sm:inline-block" },
                             ]}
                         />
+                        <p className="sm:hidden text-xs text-zinc-400 mt-2">building scalable web applications.</p>
                     </div>
 
                     <div className="flex flex-col md:flex-row items-center justify-center gap-4 mt-4">

@@ -69,7 +69,7 @@ const projects = [
 
 export default function Projects() {
     return (
-        <section id="projects" className="py-32 bg-zinc-950 relative overflow-hidden">
+        <section id="projects" className="py-20 md:py-32 bg-zinc-950 relative overflow-hidden">
             {/* Background Elements */}
             <div className="absolute inset-0 bg-gradient-to-b from-black via-zinc-950 to-black" />
             <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(6,182,212,0.05)_0%,transparent_70%)]" />
